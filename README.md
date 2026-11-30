@@ -61,7 +61,7 @@ App.jsx shows one screen at a time based on the step value:
 
 LANG_SELECT  ->  DESTINATION_SELECT  ->  DESTINATION_CONFIRM  ->  ROUTE_SELECT
                                                                         |
-                                 TICKET_SUCCESS  <-  PAYMENT  <-  TICKET_QUANTITY
+                    TICKET_SUCCESS  <-  PAYMENT  <-  TICKET_QUANTITY
 Step	What the user does	What BusMitra does
 LANG_SELECT	Chooses Telugu, Hindi or English	Saves the language for all later speech
 DESTINATION_SELECT	Says or taps a destination	Listens, shows the live transcript, matches it
@@ -165,3 +165,5 @@ busmitra/
 ├── Dockerfile
 ├── docker-compose.yml
 └── README.md
+
+<img width="1497" height="730" alt="image" src="https://github.com/user-attachments/assets/f16f6bc3-f914-4414-ba51-0e4d91523c59" />
