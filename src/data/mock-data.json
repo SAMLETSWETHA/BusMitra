@@ -1,0 +1,405 @@
+{
+  "kioskConfig": {
+    "stopId": "STOP_AMEERPET_01",
+    "kioskId": "BM-HYD-AMP-01",
+    "city": "Hyderabad",
+    "name": {
+      "en": "Ameerpet Bus Stop (Mythrivanam Junction)",
+      "te": "అమీర్‌పేట్ బస్ స్టాప్ (మైత్రీవనం జంక్షన్)",
+      "hi": "अमीरपेट बस स्टॉप (मैत्रीवनम जंक्शन)"
+    },
+    "shortName": {
+      "en": "Ameerpet Bus Stop",
+      "te": "అమీర్‌పేట్ బస్ స్టాప్",
+      "hi": "अमीरपेट बस स्टॉप"
+    },
+    "zone": "Ameerpet Metro & Transit Corridor",
+    "hubType": "Major Commercial, Education & Transit Junction",
+    "features": [
+      "Voice-First Kiosk for All Passengers",
+      "Elderly & Commuter Friendly Interface",
+      "Cash Slot & Instant UPI QR",
+      "Metro Intermodal Connection"
+    ]
+  },
+  "stops": [
+    {
+      "id": "STOP_SEC_01",
+      "name": {
+        "en": "Secunderabad Railway Station",
+        "te": "సికింద్రాబాద్ రైల్వే స్టేషన్",
+        "hi": "सिकंदराबाद रेलवे स्टेशन"
+      },
+      "shortName": {
+        "en": "Secunderabad",
+        "te": "సికింద్రాబాద్",
+        "hi": "सिकंदराबाद"
+      },
+      "category": "Railway & Intercity Hub",
+      "popular": true,
+      "distanceKm": 7.5,
+      "estimatedMins": 25,
+      "voiceKeywords": [
+        "secunderabad", "secunderabad station", "sikandarabad", "sikandrabad", "secbad", "railway station", "station",
+        "సికింద్రాబాద్", "సికింద్రాబాద్ స్టేషన్", "సికింద్రాబాదు", "సికింద్రాబాద్ వెళ్ళాలి", "సికింద్రాబాద్ పోవాలి", "స్టేషన్",
+        "सिकंदराबाद", "सिकंदराबाद स्टेशन", "सिकंदराबाद जाना है", "रेलवे स्टेशन"
+      ]
+    },
+    {
+      "id": "STOP_HITEC_02",
+      "name": {
+        "en": "Hitec City / Cyber Towers (Mindspace)",
+        "te": "హైటెక్ సిటీ / సైబర్ టవర్స్ (మైండ్‌స్పేస్)",
+        "hi": "हाईटेक सिटी / साइबर टावर्स (माइंडस्पेस)"
+      },
+      "shortName": {
+        "en": "Hitec City",
+        "te": "హైటెక్ సిటీ",
+        "hi": "हाईटेक सिटी"
+      },
+      "category": "IT Corridor",
+      "popular": true,
+      "distanceKm": 9.2,
+      "estimatedMins": 30,
+      "voiceKeywords": [
+        "hitec city", "hitech city", "cyber towers", "mindspace", "madhapur", "hi tech", "it corridor",
+        "హైటెక్ సిటీ", "హైటెక్", "సైబర్ టవర్స్", "మాదాపూర్", "హైటెక్ వెళ్ళాలి",
+        "हाईटेक सिटी", "हाईटेक", "साइबर टावर्स", "माधापुर", "हाईटेक जाना है"
+      ]
+    },
+    {
+      "id": "STOP_GACHI_03",
+      "name": {
+        "en": "Gachibowli DLF / IIIT Junction",
+        "te": "గచ్చిబౌలి DLF / IIIT జంక్షన్",
+        "hi": "गचीबोवली डीएलएफ / ट्रिपल आईटी जंक्शन"
+      },
+      "shortName": {
+        "en": "Gachibowli",
+        "te": "గచ్చిబౌలి",
+        "hi": "गचीबोवली"
+      },
+      "category": "IT Corridor",
+      "popular": true,
+      "distanceKm": 14.5,
+      "estimatedMins": 40,
+      "voiceKeywords": [
+        "gachibowli", "dlf", "gachibowli dlf", "iiit", "wipro circle", "financial district",
+        "గచ్చిబౌలి", "డిఎల్ఎఫ్", "గచ్చిబౌలి వెళ్ళాలి",
+        "गचीबोवली", "डीएलएफ", "गचीबोवली जाना है"
+      ]
+    },
+    {
+      "id": "STOP_CHAR_04",
+      "name": {
+        "en": "Charminar (Historic Old City)",
+        "te": "చార్మినార్ (చారిత్రక పాతబస్తీ)",
+        "hi": "चारमीनार (ऐतिहासिक पुराना शहर)"
+      },
+      "shortName": {
+        "en": "Charminar",
+        "te": "చార్మినార్",
+        "hi": "चारमीनार"
+      },
+      "category": "Heritage & Old City",
+      "popular": true,
+      "distanceKm": 12.0,
+      "estimatedMins": 38,
+      "voiceKeywords": [
+        "charminar", "char minar", "old city", "madina", "mecca masjid", "laad bazaar",
+        "చార్మినార్", "పాతబస్తీ", "మదీనా", "నాలుగు మినార్లు", "చార్మినార్ వెళ్ళాలి",
+        "चारमीनार", "चार मीनार", "पुराना शहर", "चारमीनार जाना है"
+      ]
+    },
+    {
+      "id": "STOP_AIR_05",
+      "name": {
+        "en": "RGIA Shamshabad Airport",
+        "te": "రాజీవ్ గాంధీ అంతర్జాతీయ విమానాశ్రయం (శంషాబాద్)",
+        "hi": "राजीव गांधी अंतर्राष्ट्रीय हवाई अड्डा (शमशाबाद)"
+      },
+      "shortName": {
+        "en": "Airport (RGIA)",
+        "te": "శంషాబాద్ ఎయిర్‌పోర్ట్",
+        "hi": "एयरपोर्ट (शमशाबाद)"
+      },
+      "category": "Airport Express",
+      "popular": true,
+      "distanceKm": 31.0,
+      "estimatedMins": 50,
+      "voiceKeywords": [
+        "airport", "rgia", "shamshabad", "flight", "aeroplane", "pushpak",
+        "ఎయిర్‌పోర్ట్", "విమానాశ్రయం", "శంషాబాద్", "పుష్పక్", "ఎయిర్ పోర్ట్ వెళ్ళాలి",
+        "एयरपोर्ट", "हवाई अड्डा", "शमशाबाद", "पुष्पक", "एयरपोर्ट जाना है"
+      ]
+    },
+    {
+      "id": "STOP_KOTI_06",
+      "name": {
+        "en": "Koti Women's College & Medical Hub",
+        "te": "కోటి మహిళా కళాశాల & మెడికల్ హబ్",
+        "hi": "कोटी महिला कॉलेज व मेडिकल हब"
+      },
+      "shortName": {
+        "en": "Koti",
+        "te": "కోటి",
+        "hi": "कोटी"
+      },
+      "category": "Commercial & Education",
+      "popular": false,
+      "distanceKm": 8.0,
+      "estimatedMins": 25,
+      "voiceKeywords": [
+        "koti", "kothi", "womens college", "bank street",
+        "కోటి", "కోతి", "కోటి వెళ్ళాలి",
+        "कोटी", "कोठी", "कोटी जाना है"
+      ]
+    },
+    {
+      "id": "STOP_MEHDI_08",
+      "name": {
+        "en": "Mehdipatnam Bus Terminal",
+        "te": "మెహదీపట్నం బస్ టెర్మినల్",
+        "hi": "मेहंदीपटनम बस टर्मिनल"
+      },
+      "shortName": {
+        "en": "Mehdipatnam",
+        "te": "మెహదీపట్నం",
+        "hi": "मेहंदीपटनम"
+      },
+      "category": "Transit Hub",
+      "popular": true,
+      "distanceKm": 6.8,
+      "estimatedMins": 20,
+      "voiceKeywords": [
+        "mehdipatnam", "mehdi patnam", "rethan bhavan", "nanal nagar",
+        "మెహదీపట్నం", "మెహదిపట్నం", "మెహదీపట్నం వెళ్ళాలి",
+        "मेहंदीपटनम", "मेहदीपटनम", "मेहंदीपटनम जाना है"
+      ]
+    },
+    {
+      "id": "STOP_MIYA_09",
+      "name": {
+        "en": "Miyapur Metro Terminal & Allwyn X Roads",
+        "te": "మియాపూర్ మెట్రో టెర్మినల్ & ఆల్విన్ చౌరస్తా",
+        "hi": "मियापुर मेट्रो टर्मिनल और ऑलविन चौराहा"
+      },
+      "shortName": {
+        "en": "Miyapur",
+        "te": "మియాపూర్",
+        "hi": "मियापुर"
+      },
+      "category": "Residential & Metro Hub",
+      "popular": true,
+      "distanceKm": 13.5,
+      "estimatedMins": 35,
+      "voiceKeywords": [
+        "miyapur", "allwyn", "kukatpally", "jntu",
+        "మియాపూర్", "మియాపూరు", "కూకట్‌పల్లి", "మియాపూర్ వెళ్ళాలి",
+        "मियापुर", "मियापूर", "मियापुर जाना है"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "ROUTE_10H_SEC",
+      "routeNumber": "10H",
+      "destinationStopId": "STOP_SEC_01",
+      "name": {
+        "en": "Ameerpet to Secunderabad Station via Panjagutta & Begumpet",
+        "te": "అమీర్‌పేట్ నుండి సికింద్రాబాద్ (పంజాగుట్ట, బేగంపేట్ మీదుగా)",
+        "hi": "अमीरपेट से सिकंदराबाद (पंजागुट्टा, बेगमपेट होते हुए)"
+      },
+      "busType": "Green Metro Deluxe",
+      "busTypeCategory": "deluxe",
+      "platform": "Bay 1",
+      "simulatedMinutes": 4,
+      "frequency": "Every 6 mins",
+      "baseFare": 20,
+      "crowdLevel": "Moderate",
+      "crowdPercentage": 55,
+      "features": ["Low Floor", "CCTV Enabled", "Digital Display Board"],
+      "viaStops": ["Panjagutta Circle", "Prakash Nagar", "Begumpet Flyover", "Paradise", "Secunderabad Station"],
+      "simulatedGps": {
+        "distanceKm": 1.1,
+        "currentLandmark": "Approaching Panjagutta flyover ramp",
+        "speedKmh": 32
+      }
+    },
+    {
+      "id": "ROUTE_49M_SEC",
+      "routeNumber": "49M",
+      "destinationStopId": "STOP_SEC_01",
+      "name": {
+        "en": "Ameerpet to Secunderabad via Sanjeeva Reddy Nagar & Paradise",
+        "te": "అమీర్‌పేట్ నుండి సికింద్రాబాద్ (ఎస్.ఆర్. నగర్, ప్యారడైజ్ మీదుగా)",
+        "hi": "अमीरपेट से सिकंदराबाद (एस.आर. नगर, पैराडाइज होते हुए)"
+      },
+      "busType": "City Ordinary",
+      "busTypeCategory": "ordinary",
+      "platform": "Bay 2",
+      "simulatedMinutes": 9,
+      "frequency": "Every 8 mins",
+      "baseFare": 15,
+      "crowdLevel": "High",
+      "crowdPercentage": 80,
+      "features": ["Frequent Shuttle", "Senior Citizen Reserved"],
+      "viaStops": ["SR Nagar", "Balkampet", "Fathenagar", "Paradise Circle", "Secunderabad Station"],
+      "simulatedGps": {
+        "distanceKm": 2.8,
+        "currentLandmark": "Crossing Balkampet Temple road",
+        "speedKmh": 25
+      }
+    },
+    {
+      "id": "ROUTE_10K_SEC",
+      "routeNumber": "10K",
+      "destinationStopId": "STOP_SEC_01",
+      "name": {
+        "en": "Ameerpet to Secunderabad Express via Somajiguda & Ranigunj",
+        "te": "అమీర్‌పేట్ నుండి సికింద్రాబాద్ ఎక్స్‌ప్రెస్ (సోమాజిగూడ, రాణిగంజ్ మీదుగా)",
+        "hi": "अमीरपेट से सिकंदराबाद एक्सप्रेस (सोमाजीगुडा, रानीगंज होते हुए)"
+      },
+      "busType": "Metro Express",
+      "busTypeCategory": "express",
+      "platform": "Bay 1",
+      "simulatedMinutes": 16,
+      "frequency": "Every 12 mins",
+      "baseFare": 25,
+      "crowdLevel": "Low",
+      "crowdPercentage": 35,
+      "features": ["Express Run", "Spacious Seating", "USB Ports"],
+      "viaStops": ["Somajiguda", "Raj Bhavan Road", "Tank Bund", "Ranigunj", "Secunderabad"],
+      "simulatedGps": {
+        "distanceKm": 4.5,
+        "currentLandmark": "At Khairatabad Junction",
+        "speedKmh": 38
+      }
+    },
+    {
+      "id": "ROUTE_127H_HITEC",
+      "routeNumber": "127H",
+      "destinationStopId": "STOP_HITEC_02",
+      "name": {
+        "en": "Ameerpet to Hitec City / Cyber Towers via Jubilee Hills",
+        "te": "అమీర్‌పేట్ నుండి హైటెక్ సిటీ (జూబ్లీహిల్స్ మీదుగా)",
+        "hi": "अमीरपेट से हाईटेक सिटी (जुबली हिल्स होते हुए)"
+      },
+      "busType": "Electric AC Bus",
+      "busTypeCategory": "ac",
+      "platform": "Bay 3",
+      "simulatedMinutes": 6,
+      "frequency": "Every 10 mins",
+      "baseFare": 35,
+      "crowdLevel": "Low",
+      "crowdPercentage": 30,
+      "features": ["100% Electric", "High Cooling AC", "Luggage Space"],
+      "viaStops": ["Mythrivanam", "Yousufguda", "Jubilee Hills Check Post", "Cyber Towers"],
+      "simulatedGps": {
+        "distanceKm": 1.6,
+        "currentLandmark": "Departed Yousufguda Metro",
+        "speedKmh": 30
+      }
+    },
+    {
+      "id": "ROUTE_216_GACHI",
+      "routeNumber": "216",
+      "destinationStopId": "STOP_GACHI_03",
+      "name": {
+        "en": "Ameerpet to Gachibowli DLF via Masab Tank & Tolichowki",
+        "te": "అమీర్‌పేట్ నుండి గచ్చిబౌలి DLF (మాసాబ్‌ట్యాంక్, టోలిచౌకి మీదుగా)",
+        "hi": "अमीरपेट से गचीबोवली डीएलएफ (मासाब टैंक, टोलीचौकी होते हुए)"
+      },
+      "busType": "City Express",
+      "busTypeCategory": "express",
+      "platform": "Bay 2",
+      "simulatedMinutes": 8,
+      "frequency": "Every 8 mins",
+      "baseFare": 30,
+      "crowdLevel": "High",
+      "crowdPercentage": 75,
+      "features": ["Fast Transit", "Double Door"],
+      "viaStops": ["Panjagutta", "Masab Tank", "Mehdipatnam", "Tolichowki", "Gachibowli DLF"],
+      "simulatedGps": {
+        "distanceKm": 2.4,
+        "currentLandmark": "Entering Mehdipatnam flyover",
+        "speedKmh": 24
+      }
+    },
+    {
+      "id": "ROUTE_222_MIYA",
+      "routeNumber": "222",
+      "destinationStopId": "STOP_MIYA_09",
+      "name": {
+        "en": "Ameerpet to Miyapur via SR Nagar & Kukatpally",
+        "te": "అమీర్‌పేట్ నుండి మియాపూర్ (ఎస్.ఆర్. నగర్, కూకట్‌పల్లి మీదుగా)",
+        "hi": "अमीरपेट से मियापुर (एस.आर. नगर, कूकटपल्ली होते हुए)"
+      },
+      "busType": "Metro Deluxe",
+      "busTypeCategory": "deluxe",
+      "platform": "Bay 3",
+      "simulatedMinutes": 5,
+      "frequency": "Every 7 mins",
+      "baseFare": 25,
+      "crowdLevel": "Moderate",
+      "crowdPercentage": 60,
+      "features": ["Air Suspension", "GPS Announcement"],
+      "viaStops": ["SR Nagar", "Erragadda", "Moosapet", "Kukatpally", "JNTU", "Miyapur"],
+      "simulatedGps": {
+        "distanceKm": 1.4,
+        "currentLandmark": "Near ESI Hospital signal",
+        "speedKmh": 28
+      }
+    },
+    {
+      "id": "ROUTE_PUSHPAK_AIR",
+      "routeNumber": "AJ-Pushpak",
+      "destinationStopId": "STOP_AIR_05",
+      "name": {
+        "en": "Ameerpet to RGIA Airport Direct Pushpak AC",
+        "te": "అమీర్‌పేట్ నుండి శంషాబాద్ ఎయిర్‌పోర్ట్ పుష్పక్ AC",
+        "hi": "अमीरपेट से शमशाबाद एयरपोर्ट डायरेक्ट पुष्पक"
+      },
+      "busType": "Pushpak Luxury AC",
+      "busTypeCategory": "ac",
+      "platform": "Bay 4",
+      "simulatedMinutes": 12,
+      "frequency": "Every 20 mins",
+      "baseFare": 200,
+      "crowdLevel": "Low",
+      "crowdPercentage": 25,
+      "features": ["Luxury Recliners", "Direct Express Corridor", "Free Wi-Fi"],
+      "viaStops": ["Banjara Hills Road No 1", "Masab Tank", "PVNR Expressway", "Airport Departures"],
+      "simulatedGps": {
+        "distanceKm": 3.6,
+        "currentLandmark": "Banjara Hills approach road",
+        "speedKmh": 42
+      }
+    },
+    {
+      "id": "ROUTE_9X_CHAR",
+      "routeNumber": "9X",
+      "destinationStopId": "STOP_CHAR_04",
+      "name": {
+        "en": "Ameerpet to Charminar Heritage Shuttle",
+        "te": "అమీర్‌పేట్ నుండి చార్మినార్ హెరిటేజ్ షటిల్",
+        "hi": "अमीरपेट से चारमीनार हेरिटेज शटल"
+      },
+      "busType": "Heritage Electric Mini",
+      "busTypeCategory": "ordinary",
+      "platform": "Bay 2",
+      "simulatedMinutes": 10,
+      "frequency": "Every 12 mins",
+      "baseFare": 25,
+      "crowdLevel": "Moderate",
+      "crowdPercentage": 50,
+      "features": ["Low Floor", "Zero Emission", "Heritage Guide"],
+      "viaStops": ["Lakdikapul", "Nampally", "Afzalgunj", "Madina", "Charminar"],
+      "simulatedGps": {
+        "distanceKm": 3.0,
+        "currentLandmark": "Near Lakdikapul bridge",
+        "speedKmh": 20
+      }
+    }
+  ]
+}
